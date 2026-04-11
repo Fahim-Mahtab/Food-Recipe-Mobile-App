@@ -1,41 +1,25 @@
-class AppStrings {
-  static const String appName = 'Recipe App';
 
-  // API Constants
-  static const String apiKey = '1c7b7113798349ecaffb5d615a136b87';
+import 'package:flutter/material.dart';
 
-  // UI Strings
-  static const String categories = 'Categories';
-  static const String searchRecipes = 'Search Recipes';
-  static const String favorites = 'Favorites';
-  static const String ingredients = 'Ingredients';
-  static const String instructions = 'Instructions';
-  static const String noRecipesFound = 'No recipes found.';
-  static const String noFavoritesYet = 'No favorite recipes yet.';
-  static const String noInstructions =
-      'Instructions not available for this recipe.';
-  static const String searchHint = 'Search for pasta, chicken...';
+class AppColors {
+  static const Color primary = Color(0xFFFF5722);
+  static const Color primaryLight = Color(0xFFFF8A50);
+  static const Color primaryDark = Color(0xFFC41C00);
+  static const Color accent = Color(0xFFFFC107);
 
-  // Newly Added UI Strings
-  static const String welcomeBack = 'Welcome Back ';
-  static const String letsCook = 'Let\'s Cook!';
-  static const String recipeDetails = 'Recipe Details';
-  static const String failedToLoadRecipe = 'Failed to load recipe details.';
-  static const String typeToSearch = 'Type to search for recipes.';
-  static const String defaultRating = '5.0';
-  static const String mins = ' mins';
-  static const String servings = ' servings';
+  static const Color background = Color(0xFFF5F5F5);
+  static const Color surface = Colors.white;
+  static const Color textPrimary = Color(0xFF212121);
+  static const Color textSecondary = Color(0xFF757575);
 
-  // Constants
-  static const List<String> recipeCategories = [
-    'Italian',
-    'Mexican',
-    'Asian',
-    'American',
-    'Indian',
-  ];
+  static const Color error = Color(0xFFB00020);
+  static const Color success = Color(0xFF4CAF50);
 
-  static const String baseUrl = 'https://api.spoonacular.com/recipes';
-  static const String profileImageUrl =
-      'https://images.stockcake.com/public/e/7/1/e71ca2d8-cda0-461f-9d70-1e3c0dcb2d3f_large/handsome-man-portrait-stockcake.jpg';
+  static const Color black = Colors.black;
+  static const Color grey = Colors.grey;
+  static const Color grey200 = Color(0xFFEEEEEE);
+  static const Color white70 = Colors.white70;
+  static const Color starColor = Color(0xFFFFD700);
+  static const Color customOverlay = Color(0x66000000);
+  static const Color favorite = Colors.red;
 }
